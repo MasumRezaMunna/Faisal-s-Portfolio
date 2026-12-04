@@ -1,7 +1,7 @@
 import { BrainCircuit, Layers, Sparkles } from 'lucide-react';
 
 /**
- * Recognizable custom SVG icons for Faisal's listed technologies and social platforms.
+ * Clean monochrome SVG icons for Faisal's listed technologies and social platforms.
  */
 export function TechIcon({ id, className = 'w-7 h-7' }) {
   switch (id) {
@@ -10,11 +10,12 @@ export function TechIcon({ id, className = 'w-7 h-7' }) {
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
           <path
             d="M15.88 3C11.16 3 11.46 5.05 11.46 5.05l.01 2.13h4.5v.64H9.67S6.6 7.47 6.6 12.23c0 4.77 2.68 4.6 2.68 4.6h1.6v-2.21s-.09-2.68 2.64-2.68h4.53s2.55.04 2.55-2.47V5.48S21 3 15.88 3Zm-2.51 1.43a.82.82 0 1 1 0 1.64.82.82 0 0 1 0-1.64Z"
-            fill="#38BDF8"
+            fill="currentColor"
           />
           <path
             d="M16.12 29c4.72 0 4.42-2.05 4.42-2.05l-.01-2.13h-4.5v-.64h6.3s3.07.35 3.07-4.41c0-4.77-2.68-4.6-2.68-4.6h-1.6v2.21s.09 2.68-2.64 2.68h-4.53s-2.55-.04-2.55 2.47v3.99S11 29 16.12 29Zm2.51-1.43a.82.82 0 1 1 0-1.64.82.82 0 0 1 0 1.64Z"
-            fill="#FACC15"
+            fill="currentColor"
+            fillOpacity="0.6"
           />
         </svg>
       );
@@ -22,40 +23,40 @@ export function TechIcon({ id, className = 'w-7 h-7' }) {
     case 'sql':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <ellipse cx="16" cy="8" rx="10" ry="3.5" fill="#60A5FA" fillOpacity="0.25" stroke="#60A5FA" strokeWidth="1.8" />
-          <path d="M6 8v8c0 1.93 4.48 3.5 10 3.5s10-1.57 10-3.5V8" stroke="#60A5FA" strokeWidth="1.8" />
-          <path d="M6 16v8c0 1.93 4.48 3.5 10 3.5s10-1.57 10-3.5v-8" stroke="#38BDF8" strokeWidth="1.8" />
+          <ellipse cx="16" cy="8" rx="10" ry="3.5" fill="currentColor" fillOpacity="0.15" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M6 8v8c0 1.93 4.48 3.5 10 3.5s10-1.57 10-3.5V8" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M6 16v8c0 1.93 4.48 3.5 10 3.5s10-1.57 10-3.5v-8" stroke="currentColor" strokeOpacity="0.7" strokeWidth="1.8" />
         </svg>
       );
 
     case 'numpy':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <path d="M16 3 27 9.2v13.6L16 29 5 22.8V9.2L16 3Z" fill="#0EA5E9" fillOpacity="0.18" stroke="#38BDF8" strokeWidth="1.8" />
-          <path d="M16 3v13m0 0 11-6.8M16 16 5 9.2M16 16v13" stroke="#38BDF8" strokeWidth="1.5" strokeOpacity="0.7" />
-          <path d="M11 21V11l4.5 6.5V11" stroke="#E0F2FE" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M16 3 27 9.2v13.6L16 29 5 22.8V9.2L16 3Z" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M16 3v13m0 0 11-6.8M16 16 5 9.2M16 16v13" stroke="currentColor" strokeWidth="1.4" strokeOpacity="0.55" />
+          <path d="M11 21V11l4.5 6.5V11" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
 
     case 'pandas':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <rect x="8" y="5" width="3.5" height="10" rx="1.2" fill="#818CF8" />
-          <rect x="8" y="18" width="3.5" height="9" rx="1.2" fill="#F472B6" />
-          <rect x="14.2" y="9" width="3.5" height="18" rx="1.2" fill="#38BDF8" />
-          <rect x="20.5" y="5" width="3.5" height="9" rx="1.2" fill="#FACC15" />
-          <rect x="20.5" y="17" width="3.5" height="10" rx="1.2" fill="#818CF8" />
+          <rect x="8" y="5" width="3.5" height="10" rx="1.2" fill="currentColor" />
+          <rect x="8" y="18" width="3.5" height="9" rx="1.2" fill="currentColor" fillOpacity="0.55" />
+          <rect x="14.2" y="9" width="3.5" height="18" rx="1.2" fill="currentColor" fillOpacity="0.85" />
+          <rect x="20.5" y="5" width="3.5" height="9" rx="1.2" fill="currentColor" fillOpacity="0.55" />
+          <rect x="20.5" y="17" width="3.5" height="10" rx="1.2" fill="currentColor" />
         </svg>
       );
 
     case 'matplotlib':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <circle cx="16" cy="16" r="11" fill="#0EA5E9" fillOpacity="0.14" stroke="#38BDF8" strokeWidth="1.7" />
-          <path d="M16 16V5a11 11 0 0 1 9.53 5.5L16 16Z" fill="#F97316" fillOpacity="0.85" />
-          <path d="M16 16l9.53-5.5A11 11 0 0 1 21.5 25.5L16 16Z" fill="#22D3EE" fillOpacity="0.8" />
-          <path d="M16 16 8.2 23.8" stroke="#A855F7" strokeWidth="2.2" strokeLinecap="round" />
-          <circle cx="16" cy="16" r="2.3" fill="#F8FAFC" />
+          <circle cx="16" cy="16" r="11" fill="currentColor" fillOpacity="0.1" stroke="currentColor" strokeWidth="1.7" />
+          <path d="M16 16V5a11 11 0 0 1 9.53 5.5L16 16Z" fill="currentColor" fillOpacity="0.75" />
+          <path d="M16 16l9.53-5.5A11 11 0 0 1 21.5 25.5L16 16Z" fill="currentColor" fillOpacity="0.4" />
+          <path d="M16 16 8.2 23.8" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" />
+          <circle cx="16" cy="16" r="2.2" fill="currentColor" />
         </svg>
       );
 
@@ -64,55 +65,55 @@ export function TechIcon({ id, className = 'w-7 h-7' }) {
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
           <path
             d="M4 22c3-8 6-13 10-13s5 10 9 10c2.5 0 4-3 5-6"
-            stroke="#22D3EE"
+            stroke="currentColor"
             strokeWidth="2.2"
             strokeLinecap="round"
           />
           <path
             d="M4 24c4-4 7-7 11-7s6 6 13 4"
-            stroke="#818CF8"
+            stroke="currentColor"
             strokeWidth="2"
             strokeLinecap="round"
-            strokeOpacity="0.85"
+            strokeOpacity="0.55"
           />
-          <circle cx="14" cy="9" r="2.2" fill="#38BDF8" />
-          <circle cx="23" cy="19" r="2.2" fill="#C084FC" />
+          <circle cx="14" cy="9" r="2.2" fill="currentColor" />
+          <circle cx="23" cy="19" r="2.2" fill="currentColor" fillOpacity="0.7" />
         </svg>
       );
 
     case 'machine-learning':
-      return <BrainCircuit className={`${className} text-purple-400`} aria-hidden="true" />;
+      return <BrainCircuit className={className} aria-hidden="true" />;
 
     case 'scikit-learn':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <circle cx="12.5" cy="17" r="7.5" fill="#F97316" fillOpacity="0.22" stroke="#FB923C" strokeWidth="1.8" />
-          <circle cx="20.5" cy="14" r="6.5" fill="#38BDF8" fillOpacity="0.22" stroke="#38BDF8" strokeWidth="1.8" />
-          <circle cx="16" cy="15.5" r="2" fill="#F8FAFC" />
+          <circle cx="12.5" cy="17" r="7.5" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.8" />
+          <circle cx="20.5" cy="14" r="6.5" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeOpacity="0.75" strokeWidth="1.8" />
+          <circle cx="16" cy="15.5" r="2" fill="currentColor" />
         </svg>
       );
 
     case 'deep-learning':
-      return <Layers className={`${className} text-pink-400`} aria-hidden="true" />;
+      return <Layers className={className} aria-hidden="true" />;
 
     case 'tensorflow':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <path d="M16 4 6 9.8v5.5l6.5-3.8v14.8L16 28.4V4Z" fill="#FB923C" />
-          <path d="M16 4l10 5.8v5.5l-6.5-3.8v4.2l3.8 2.2v4.8l-3.8-2.2v5.8L16 28.4V4Z" fill="#F97316" fillOpacity="0.85" />
+          <path d="M16 4 6 9.8v5.5l6.5-3.8v14.8L16 28.4V4Z" fill="currentColor" />
+          <path d="M16 4l10 5.8v5.5l-6.5-3.8v4.2l3.8 2.2v4.8l-3.8-2.2v5.8L16 28.4V4Z" fill="currentColor" fillOpacity="0.6" />
         </svg>
       );
 
     case 'keras':
       return (
         <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-          <rect x="4" y="4" width="24" height="24" rx="5" fill="#EF4444" fillOpacity="0.2" stroke="#F43F5E" strokeWidth="1.8" />
-          <path d="M11 9v14M11 16l9.5-7M14.5 13.5 21 23" stroke="#FDA4AF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="4" y="4" width="24" height="24" rx="5" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M11 9v14M11 16l9.5-7M14.5 13.5 21 23" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
 
     default:
-      return <Sparkles className={`${className} text-cyan-400`} aria-hidden="true" />;
+      return <Sparkles className={className} aria-hidden="true" />;
   }
 }
 

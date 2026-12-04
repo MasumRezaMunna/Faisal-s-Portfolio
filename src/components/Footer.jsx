@@ -10,22 +10,20 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative border-t border-slate-200/80 dark:border-white/10 bg-white/80 dark:bg-[#050914] py-12 text-slate-600 dark:text-slate-300 backdrop-blur-md transition-colors duration-300">
+    <footer className="relative border-t border-zinc-200 dark:border-zinc-800 bg-white/80 dark:bg-zinc-950/90 py-12 text-zinc-600 dark:text-zinc-400 backdrop-blur-md transition-colors duration-300">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Brand */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 via-purple-600 to-cyan-400 p-[1.5px]">
-                <span className="flex h-full w-full items-center justify-center rounded-[10px] bg-white dark:bg-[#070E22] font-display text-xs font-bold text-slate-900 dark:text-white transition-colors">
-                  {PERSONAL_INFO.initials}
-                </span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-950 dark:bg-white font-display text-xs font-bold text-white dark:text-zinc-950 transition-colors">
+                {PERSONAL_INFO.initials}
               </span>
               <div>
-                <p className="font-display text-base font-bold text-slate-900 dark:text-white">
+                <p className="font-display text-base font-bold text-zinc-950 dark:text-white">
                   {PERSONAL_INFO.name}
                 </p>
-                <p className="text-xs text-blue-600 dark:text-cyan-300/90">
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
                   {PERSONAL_INFO.title}
                 </p>
               </div>
@@ -40,7 +38,7 @@ export default function Footer() {
                   <a
                     href={link.href}
                     onClick={(e) => handleShortcut(e, link.href)}
-                    className="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded"
+                    className="text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded"
                   >
                     {link.label}
                   </a>
@@ -59,7 +57,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 aria-label={`${social.label} profile`}
                 title={social.label}
-                className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-white/[0.04] text-slate-600 dark:text-slate-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-400 dark:hover:border-cyan-400/50 hover:text-blue-700 dark:hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-400 dark:hover:border-zinc-600 hover:text-zinc-950 dark:hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
               >
                 <SocialIcon id={social.id} className="h-4 w-4" />
               </a>
@@ -68,7 +66,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright */}
-        <div className="mt-8 border-t border-slate-200/80 dark:border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <div className="mt-8 border-t border-zinc-200 dark:border-zinc-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500 dark:text-zinc-500">
           <p>
             &copy; {CURRENT_YEAR} {PERSONAL_INFO.name}. All rights reserved.
           </p>
