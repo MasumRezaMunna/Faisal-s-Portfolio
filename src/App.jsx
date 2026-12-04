@@ -9,33 +9,36 @@ import LearningJourney from './components/LearningJourney';
 import Navbar from './components/Navbar';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
+import { ThemeProvider } from './context/ThemeContext';
 
 export default function App() {
   return (
-    <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen flex flex-col">
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-xl focus:bg-cyan-500 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-950"
-        >
-          Skip to main content
-        </a>
+    <ThemeProvider>
+      <MotionConfig reducedMotion="user">
+        <div className="relative min-h-screen flex flex-col">
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-xl focus:bg-cyan-500 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-950"
+          >
+            Skip to main content
+          </a>
 
-        <AmbientBackground />
-        <Navbar />
+          <AmbientBackground />
+          <Navbar />
 
-        <main id="main-content" className="flex-1">
-          <Hero />
-          <About />
-          <Skills />
-          <Education />
-          <LearningJourney />
-          <Projects />
-          <Contact />
-        </main>
+          <main id="main-content" className="flex-1">
+            <Hero />
+            <About />
+            <Skills />
+            <Education />
+            <LearningJourney />
+            <Projects />
+            <Contact />
+          </main>
 
-        <Footer />
-      </div>
-    </MotionConfig>
+          <Footer />
+        </div>
+      </MotionConfig>
+    </ThemeProvider>
   );
 }

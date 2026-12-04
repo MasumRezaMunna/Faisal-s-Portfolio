@@ -60,7 +60,8 @@ export const SKILL_CATEGORIES = [
     accent: 'blue',
     gradient: 'from-blue-500 via-indigo-500 to-cyan-400',
     glow: 'group-hover:shadow-blue-500/20',
-    badgeClass: 'bg-blue-500/15 text-blue-300 border-blue-400/30',
+    badgeClass:
+      'bg-blue-500/10 text-blue-700 border-blue-500/25 dark:bg-blue-500/15 dark:text-blue-300 dark:border-blue-400/30',
     skills: [
       { id: 'python', name: 'Python', tag: 'Core Language' },
       { id: 'sql', name: 'SQL', tag: 'Structured Queries' },
@@ -73,7 +74,8 @@ export const SKILL_CATEGORIES = [
     accent: 'cyan',
     gradient: 'from-cyan-400 via-teal-400 to-blue-500',
     glow: 'group-hover:shadow-cyan-500/20',
-    badgeClass: 'bg-cyan-500/15 text-cyan-300 border-cyan-400/30',
+    badgeClass:
+      'bg-cyan-500/10 text-cyan-700 border-cyan-500/25 dark:bg-cyan-500/15 dark:text-cyan-300 dark:border-cyan-400/30',
     skills: [
       { id: 'numpy', name: 'NumPy', tag: 'Array Computing' },
       { id: 'pandas', name: 'Pandas', tag: 'Data Manipulation' },
@@ -88,7 +90,8 @@ export const SKILL_CATEGORIES = [
     accent: 'purple',
     gradient: 'from-purple-500 via-violet-500 to-pink-500',
     glow: 'group-hover:shadow-purple-500/20',
-    badgeClass: 'bg-purple-500/15 text-purple-300 border-purple-400/30',
+    badgeClass:
+      'bg-purple-500/10 text-purple-700 border-purple-500/25 dark:bg-purple-500/15 dark:text-purple-300 dark:border-purple-400/30',
     skills: [
       { id: 'machine-learning', name: 'Machine Learning', tag: 'Core Discipline' },
       { id: 'scikit-learn', name: 'Scikit-learn', tag: 'ML Toolkit' },
@@ -101,7 +104,8 @@ export const SKILL_CATEGORIES = [
     accent: 'pink',
     gradient: 'from-pink-500 via-rose-500 to-orange-400',
     glow: 'group-hover:shadow-pink-500/20',
-    badgeClass: 'bg-pink-500/15 text-pink-300 border-pink-400/30',
+    badgeClass:
+      'bg-pink-500/10 text-pink-700 border-pink-500/25 dark:bg-pink-500/15 dark:text-pink-300 dark:border-pink-400/30',
     skills: [
       { id: 'deep-learning', name: 'Deep Learning', tag: 'Neural Paradigm' },
       { id: 'tensorflow', name: 'TensorFlow', tag: 'DL Ecosystem' },
