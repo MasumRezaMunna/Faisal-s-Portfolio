@@ -56,17 +56,18 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, '#home')}
-          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded-xl"
+          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl"
           aria-label="Faisal Mahmud — Home"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-950 dark:bg-white font-display text-sm font-bold tracking-tight text-white dark:text-zinc-950 shadow-sm transition-transform duration-300 group-hover:scale-105">
+          <span className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-orange-500/40 bg-zinc-950 dark:bg-zinc-900 font-display text-sm font-bold tracking-tight text-white shadow-sm transition-transform duration-300 group-hover:scale-105 group-hover:border-orange-500">
             {PERSONAL_INFO.initials}
+            <span className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-orange-500 ring-2 ring-white dark:ring-zinc-950" />
           </span>
           <span className="hidden sm:flex flex-col leading-none">
             <span className="font-display text-sm font-bold text-zinc-950 dark:text-white tracking-tight">
               {PERSONAL_INFO.name}
             </span>
-            <span className="text-[11px] font-medium text-zinc-500 dark:text-zinc-400 mt-0.5">
+            <span className="text-[11px] font-medium text-orange-600 dark:text-orange-400 mt-0.5">
               {PERSONAL_INFO.title}
             </span>
           </span>
@@ -81,9 +82,9 @@ export default function Navbar() {
                 <a
                   href={link.href}
                   onClick={(e) => handleNavClick(e, link.href)}
-                  className={`relative block rounded-full px-4 py-1.5 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 ${
+                  className={`relative block rounded-full px-4 py-1.5 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
                     isActive
-                      ? 'text-white dark:text-zinc-950'
+                      ? 'text-white'
                       : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white'
                   }`}
                 >
@@ -91,7 +92,7 @@ export default function Navbar() {
                     <motion.span
                       layoutId="nav-active-pill"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                      className="absolute inset-0 -z-10 rounded-full bg-zinc-950 dark:bg-white shadow-sm"
+                      className="absolute inset-0 -z-10 rounded-full bg-orange-500 shadow-sm shadow-orange-500/30"
                     />
                   )}
                   {link.label}
@@ -108,16 +109,16 @@ export default function Navbar() {
             onClick={toggleTheme}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
             title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="group inline-flex h-10 items-center gap-2 rounded-full border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-3.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 shadow-sm transition-all duration-200 hover:border-zinc-400 dark:hover:border-zinc-600 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+            className="group inline-flex h-10 items-center gap-2 rounded-full border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-3.5 text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-100 shadow-sm transition-all duration-200 hover:border-orange-500/60 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
           >
             {isDark ? (
               <>
-                <Sun className="h-4 w-4 text-zinc-100 transition-transform duration-300 group-hover:rotate-45" aria-hidden="true" />
+                <Sun className="h-4 w-4 text-orange-400 transition-transform duration-300 group-hover:rotate-45" aria-hidden="true" />
                 <span className="hidden sm:inline">Light</span>
               </>
             ) : (
               <>
-                <Moon className="h-4 w-4 text-zinc-900 transition-transform duration-300 group-hover:-rotate-12" aria-hidden="true" />
+                <Moon className="h-4 w-4 text-orange-600 transition-transform duration-300 group-hover:-rotate-12" aria-hidden="true" />
                 <span className="hidden sm:inline">Dark</span>
               </>
             )}
@@ -129,7 +130,7 @@ export default function Navbar() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-800 dark:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+            className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-800 dark:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -162,13 +163,13 @@ export default function Navbar() {
                       onClick={(e) => handleNavClick(e, link.href)}
                       className={`flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium transition-colors ${
                         isActive
-                          ? 'bg-zinc-950 text-white dark:bg-white dark:text-zinc-950'
+                          ? 'bg-orange-500 text-white'
                           : 'text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900 hover:text-zinc-950 dark:hover:text-white'
                       }`}
                     >
                       <span>{link.label}</span>
                       {isActive && (
-                        <span className="h-2 w-2 rounded-full bg-white dark:bg-zinc-950" aria-hidden="true" />
+                        <span className="h-2 w-2 rounded-full bg-white" aria-hidden="true" />
                       )}
                     </a>
                   </motion.li>

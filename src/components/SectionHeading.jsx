@@ -17,8 +17,8 @@ export default function SectionHeading({
       className={`max-w-2xl ${alignmentClass} mb-12 md:mb-14`}
     >
       {eyebrow && (
-        <span className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-100 text-zinc-700 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase mb-4">
-          <span className="h-1.5 w-1.5 rounded-full bg-zinc-900 dark:bg-zinc-100" />
+        <span className="inline-flex items-center gap-2 rounded-full border border-orange-500/25 bg-orange-500/10 text-orange-700 dark:border-orange-500/30 dark:bg-orange-500/10 dark:text-orange-400 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase mb-4">
+          <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
           {eyebrow}
         </span>
       )}

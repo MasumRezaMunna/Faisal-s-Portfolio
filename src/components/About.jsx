@@ -34,19 +34,19 @@ function NeuralIllustration() {
     <div className="relative overflow-hidden rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-8 shadow-xl shadow-zinc-950/5 dark:shadow-black/30">
       <div className="relative flex items-center justify-between border-b border-zinc-200 dark:border-zinc-800 pb-4 mb-5">
         <div className="flex items-center gap-2">
-          <span className="h-2.5 w-2.5 rounded-full bg-zinc-400 dark:bg-zinc-600" />
+          <span className="h-2.5 w-2.5 rounded-full bg-orange-500" />
           <span className="h-2.5 w-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-          <span className="h-2.5 w-2.5 rounded-full bg-zinc-900 dark:bg-zinc-200" />
+          <span className="h-2.5 w-2.5 rounded-full bg-zinc-400 dark:bg-zinc-600" />
         </div>
-        <span className="font-mono text-[11px] uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+        <span className="font-mono text-[11px] uppercase tracking-widest text-orange-600 dark:text-orange-400">
           Neural Architecture
         </span>
       </div>
 
-      {/* Monochrome SVG Neural Graph */}
+      {/* Neural Graph with Orange Accent */}
       <svg
         viewBox="0 0 380 270"
-        className="w-full h-auto text-zinc-900 dark:text-zinc-100"
+        className="w-full h-auto"
         role="img"
         aria-label="Abstract neural network illustration representing AI and Machine Learning"
       >
@@ -60,8 +60,8 @@ function NeuralIllustration() {
                 y1={y1}
                 x2={xCoords[lIdx + 1]}
                 y2={y2}
-                stroke="currentColor"
-                strokeOpacity="0.22"
+                stroke="#F97316"
+                strokeOpacity="0.28"
                 strokeWidth="1.4"
                 initial={{ pathLength: 0, opacity: 0.2 }}
                 whileInView={{ pathLength: 1, opacity: 0.7 }}
@@ -80,7 +80,8 @@ function NeuralIllustration() {
                 cx={xCoords[lIdx]}
                 cy={y}
                 r="14"
-                className="fill-zinc-50 dark:fill-zinc-950 stroke-zinc-400 dark:stroke-zinc-600"
+                className="fill-zinc-50 dark:fill-zinc-950"
+                stroke={lIdx === 3 || lIdx === 0 ? '#F97316' : '#71717A'}
                 strokeWidth="2"
                 initial={{ scale: 0.6, opacity: 0 }}
                 whileInView={{ scale: 1, opacity: 1 }}
@@ -91,7 +92,7 @@ function NeuralIllustration() {
                 cx={xCoords[lIdx]}
                 cy={y}
                 r="4.5"
-                className="fill-zinc-900 dark:fill-zinc-100"
+                fill={lIdx === 3 || lIdx === 0 ? '#F97316' : '#A1A1AA'}
               />
             </g>
           )),
@@ -122,7 +123,7 @@ function NeuralIllustration() {
         </div>
         <div className="rounded-xl bg-zinc-50 dark:bg-zinc-950 px-3 py-2.5 border border-zinc-200 dark:border-zinc-800">
           <p className="text-zinc-500 dark:text-zinc-400">Department</p>
-          <p className="font-semibold text-zinc-900 dark:text-white mt-0.5">
+          <p className="font-semibold text-orange-600 dark:text-orange-400 mt-0.5">
             {PERSONAL_INFO.department}
           </p>
         </div>
@@ -182,9 +183,9 @@ export default function About() {
                 return (
                   <div
                     key={pillar.title}
-                    className="group rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-zinc-400 dark:hover:border-zinc-600"
+                    className="group rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-orange-500/50"
                   >
-                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 mb-3">
+                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-orange-500/25 bg-orange-500/10 text-orange-600 dark:text-orange-400 mb-3">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
                     <h3 className="text-sm font-bold text-zinc-950 dark:text-white">{pillar.title}</h3>

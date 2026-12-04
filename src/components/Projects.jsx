@@ -29,11 +29,11 @@ export default function Projects() {
               <div className="relative w-full max-w-[280px] rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 p-5 shadow-inner">
                 <div className="flex items-center justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3 mb-4">
                   <span className="flex items-center gap-2 text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                    <Code2 className="h-4 w-4" aria-hidden="true" />
+                    <Code2 className="h-4 w-4 text-orange-500" aria-hidden="true" />
                     AI Lab Blueprint
                   </span>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-zinc-200/80 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 px-2.5 py-0.5 text-[10px] font-semibold text-zinc-800 dark:text-zinc-200">
-                    <span className="h-1.5 w-1.5 rounded-full bg-zinc-900 dark:bg-zinc-100 animate-pulse" />
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-500/10 border border-orange-500/30 px-2.5 py-0.5 text-[10px] font-semibold text-orange-700 dark:text-orange-300">
+                    <span className="h-1.5 w-1.5 rounded-full bg-orange-500 animate-pulse" />
                     In Progress
                   </span>
                 </div>
@@ -52,17 +52,17 @@ export default function Projects() {
                     height="122"
                     rx="12"
                     fill="none"
-                    stroke="currentColor"
-                    strokeOpacity="0.28"
+                    stroke="#F97316"
+                    strokeOpacity="0.4"
                     strokeWidth="1.5"
                     strokeDasharray="6 4"
                   />
-                  <circle cx="62" cy="60" r="18" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeOpacity="0.65" strokeWidth="1.6" />
-                  <circle cx="110" cy="96" r="18" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeOpacity="0.8" strokeWidth="1.6" />
-                  <circle cx="158" cy="56" r="18" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeOpacity="0.65" strokeWidth="1.6" />
-                  <path d="M78 68 L94 86 M126 86 L142 66" stroke="currentColor" strokeOpacity="0.55" strokeWidth="1.8" strokeLinecap="round" />
+                  <circle cx="62" cy="60" r="18" fill="currentColor" fillOpacity="0.06" stroke="currentColor" strokeOpacity="0.55" strokeWidth="1.6" />
+                  <circle cx="110" cy="96" r="18" fill="#F97316" fillOpacity="0.16" stroke="#F97316" strokeWidth="1.8" />
+                  <circle cx="158" cy="56" r="18" fill="currentColor" fillOpacity="0.06" stroke="currentColor" strokeOpacity="0.55" strokeWidth="1.6" />
+                  <path d="M78 68 L94 86 M126 86 L142 66" stroke="#F97316" strokeOpacity="0.7" strokeWidth="1.8" strokeLinecap="round" />
                   <rect x="42" y="118" width="136" height="6" rx="3" className="fill-zinc-200 dark:fill-zinc-800" />
-                  <rect x="42" y="118" width="72" height="6" rx="3" fill="currentColor" />
+                  <rect x="42" y="118" width="76" height="6" rx="3" fill="#F97316" />
                 </svg>
 
                 <div className="mt-4 grid grid-cols-3 gap-2 text-center text-[11px] font-mono text-zinc-600 dark:text-zinc-400">
@@ -81,8 +81,8 @@ export default function Projects() {
 
             {/* Copy & GitHub CTA */}
             <div className="lg:col-span-7 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800 px-3.5 py-1 text-xs font-semibold text-zinc-800 dark:text-zinc-200 mb-4">
-                <Compass className="h-3.5 w-3.5 text-zinc-900 dark:text-zinc-100" aria-hidden="true" />
+              <div className="inline-flex items-center gap-2 rounded-full border border-orange-500/25 bg-orange-500/10 px-3.5 py-1 text-xs font-semibold text-orange-700 dark:text-orange-300 mb-4">
+                <Compass className="h-3.5 w-3.5 text-orange-500" aria-hidden="true" />
                 <span>Currently Studying &amp; Experimenting</span>
               </div>
 
@@ -100,15 +100,15 @@ export default function Projects() {
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-zinc-950 dark:bg-white px-6 py-3 text-sm font-semibold text-white dark:text-zinc-950 transition-all duration-300 hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                  className="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/25 transition-all duration-300 hover:bg-orange-600 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                 >
                   <SocialIcon id="github" className="h-4.5 w-4.5" />
                   <span>Follow Progress on GitHub</span>
-                  <ExternalLink className="h-3.5 w-3.5 opacity-70" aria-hidden="true" />
+                  <ExternalLink className="h-3.5 w-3.5 opacity-85" aria-hidden="true" />
                 </a>
 
                 <span className="inline-flex items-center gap-1.5 text-xs text-zinc-500 dark:text-zinc-400">
-                  <Sparkles className="h-3.5 w-3.5 text-zinc-700 dark:text-zinc-300" aria-hidden="true" />
+                  <Sparkles className="h-3.5 w-3.5 text-orange-500" aria-hidden="true" />
                   First repositories will appear here soon
                 </span>
               </div>

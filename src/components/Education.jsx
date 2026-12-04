@@ -25,22 +25,22 @@ export default function Education() {
         >
           {/* Vertical Timeline Spine */}
           <div
-            className="absolute left-6 sm:left-8 top-6 bottom-6 w-[2px] bg-zinc-200 dark:bg-zinc-800"
+            className="absolute left-6 sm:left-8 top-6 bottom-6 w-[2px] bg-gradient-to-b from-orange-500 via-orange-500/40 to-zinc-200 dark:to-zinc-800"
             aria-hidden="true"
           />
 
           {/* Education Timeline Item */}
           <div className="relative pl-16 sm:pl-22">
             {/* Timeline Node Icon */}
-            <div className="absolute left-0 sm:left-2 top-6 flex h-12 w-12 items-center justify-center rounded-2xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-md">
-              <GraduationCap className="h-6 w-6 text-zinc-900 dark:text-zinc-100" aria-hidden="true" />
+            <div className="absolute left-0 sm:left-2 top-6 flex h-12 w-12 items-center justify-center rounded-2xl border border-orange-500/40 bg-white dark:bg-zinc-900 shadow-md shadow-orange-500/10">
+              <GraduationCap className="h-6 w-6 text-orange-600 dark:text-orange-400" aria-hidden="true" />
             </div>
 
             {/* Education Card */}
-            <div className="group rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-8 shadow-xl shadow-zinc-950/5 dark:shadow-black/30 transition-all duration-300 hover:-translate-y-1 hover:border-zinc-400 dark:hover:border-zinc-700">
+            <div className="group rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-8 shadow-xl shadow-zinc-950/5 dark:shadow-black/30 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50">
               <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                <span className="inline-flex items-center gap-2 rounded-full border border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800 px-3.5 py-1 text-xs font-semibold text-zinc-800 dark:text-zinc-200">
-                  <Building2 className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="inline-flex items-center gap-2 rounded-full border border-orange-500/25 bg-orange-500/10 px-3.5 py-1 text-xs font-semibold text-orange-700 dark:text-orange-300">
+                  <Building2 className="h-3.5 w-3.5 text-orange-500" aria-hidden="true" />
                   University Education
                 </span>
                 <span className="font-mono text-xs text-zinc-600 dark:text-zinc-400 rounded-full border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 px-3 py-1">
@@ -56,7 +56,7 @@ export default function Education() {
                 <span className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
                   Department:
                 </span>
-                <span className="rounded-xl bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 px-3.5 py-1 text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
+                <span className="rounded-xl bg-orange-500/10 border border-orange-500/25 px-3.5 py-1 text-sm sm:text-base font-semibold text-orange-700 dark:text-orange-300">
                   {PERSONAL_INFO.department}
                 </span>
               </div>

@@ -42,9 +42,9 @@ export default function Contact() {
               </h3>
 
               {/* Email Card */}
-              <div className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-4 sm:p-5 transition-all duration-250 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-white dark:hover:bg-zinc-800/70">
+              <div className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-4 sm:p-5 transition-all duration-250 hover:border-orange-500/50 hover:bg-white dark:hover:bg-zinc-800/70">
                 <div className="flex items-center gap-4 min-w-0">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 shadow-sm">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-500 text-white shadow-sm shadow-orange-500/20">
                     <Mail className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div className="min-w-0">
@@ -62,17 +62,17 @@ export default function Contact() {
                     type="button"
                     onClick={() => handleCopy(PERSONAL_INFO.email, 'email')}
                     aria-label="Copy email address"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-zinc-950 dark:hover:text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-orange-600 dark:hover:text-orange-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                   >
                     {copiedField === 'email' ? (
-                      <Check className="h-4 w-4 text-zinc-950 dark:text-white" />
+                      <Check className="h-4 w-4 text-orange-500" />
                     ) : (
                       <Copy className="h-4 w-4" />
                     )}
                   </button>
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
-                    className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 dark:bg-white px-4 py-2.5 text-sm font-semibold text-white dark:text-zinc-950 shadow-sm transition-transform duration-200 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                    className="inline-flex items-center gap-2 rounded-xl bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white shadow-sm shadow-orange-500/20 transition-all duration-200 hover:bg-orange-600 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                   >
                     <Mail className="h-4 w-4" aria-hidden="true" />
                     <span>Email Me</span>
@@ -81,9 +81,9 @@ export default function Contact() {
               </div>
 
               {/* Phone Card */}
-              <div className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-4 sm:p-5 transition-all duration-250 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-white dark:hover:bg-zinc-800/70">
+              <div className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-4 sm:p-5 transition-all duration-250 hover:border-orange-500/50 hover:bg-white dark:hover:bg-zinc-800/70">
                 <div className="flex items-center gap-4 min-w-0">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 shadow-sm">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-zinc-950 dark:bg-zinc-800 text-orange-400 border border-zinc-800 dark:border-zinc-700 shadow-sm">
                     <Phone className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div className="min-w-0">
@@ -101,17 +101,17 @@ export default function Contact() {
                     type="button"
                     onClick={() => handleCopy(PERSONAL_INFO.phone, 'phone')}
                     aria-label="Copy phone number"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-zinc-950 dark:hover:text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-orange-600 dark:hover:text-orange-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                   >
                     {copiedField === 'phone' ? (
-                      <Check className="h-4 w-4 text-zinc-950 dark:text-white" />
+                      <Check className="h-4 w-4 text-orange-500" />
                     ) : (
                       <Copy className="h-4 w-4" />
                     )}
                   </button>
                   <a
                     href={`tel:${PERSONAL_INFO.phone}`}
-                    className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 dark:bg-white px-4 py-2.5 text-sm font-semibold text-white dark:text-zinc-950 shadow-sm transition-transform duration-200 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                    className="inline-flex items-center gap-2 rounded-xl bg-zinc-950 dark:bg-white px-4 py-2.5 text-sm font-semibold text-white dark:text-zinc-950 shadow-sm transition-transform duration-200 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />
                     <span>Call Now</span>
@@ -132,10 +132,10 @@ export default function Contact() {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 px-4 py-3.5 transition-all duration-250 hover:-translate-y-0.5 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-white dark:hover:bg-zinc-800/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+                    className="group flex items-center justify-between rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 px-4 py-3.5 transition-all duration-250 hover:-translate-y-0.5 hover:border-orange-500/50 hover:bg-white dark:hover:bg-zinc-800/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
                   >
                     <div className="flex items-center gap-3.5 min-w-0">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 transition-colors">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 group-hover:text-orange-600 dark:group-hover:text-orange-400 group-hover:border-orange-500/40 transition-colors">
                         <SocialIcon id={social.id} className="h-5 w-5" />
                       </span>
                       <div className="min-w-0">
@@ -148,7 +148,7 @@ export default function Contact() {
                       </div>
                     </div>
                     <ExternalLink
-                      className="h-4 w-4 shrink-0 text-zinc-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-zinc-900 dark:group-hover:text-white"
+                      className="h-4 w-4 shrink-0 text-zinc-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-orange-500"
                       aria-hidden="true"
                     />
                   </a>

@@ -21,12 +21,12 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: catIndex * 0.08 }}
-              className="group relative rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-7 shadow-lg shadow-zinc-950/5 dark:shadow-black/25 transition-all duration-300 hover:border-zinc-400 dark:hover:border-zinc-700"
+              className="group relative rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-7 shadow-lg shadow-zinc-950/5 dark:shadow-black/25 transition-all duration-300 hover:border-orange-500/45"
             >
               {/* Category Header */}
               <div className="flex items-start justify-between gap-4 mb-6">
                 <div>
-                  <span className="inline-block rounded-full border border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800 px-3 py-0.5 text-[11px] font-semibold tracking-wide uppercase text-zinc-700 dark:text-zinc-300 mb-2.5">
+                  <span className="inline-block rounded-full border border-orange-500/25 bg-orange-500/10 px-3 py-0.5 text-[11px] font-semibold tracking-wide uppercase text-orange-700 dark:text-orange-400 mb-2.5">
                     Category 0{catIndex + 1}
                   </span>
                   <h3 className="text-xl sm:text-2xl font-bold text-zinc-950 dark:text-white tracking-tight">
@@ -45,9 +45,9 @@ export default function Skills() {
                     key={skill.id}
                     whileHover={{ y: -3, scale: 1.015 }}
                     transition={{ type: 'spring', stiffness: 360, damping: 24 }}
-                    className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-3.5 transition-colors duration-200 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-white dark:hover:bg-zinc-800/70"
+                    className="group/skill flex items-center gap-3.5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950/70 p-3.5 transition-colors duration-200 hover:border-orange-500/50 hover:bg-white dark:hover:bg-zinc-800/70"
                   >
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 shadow-sm">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-orange-600 dark:text-orange-400 shadow-sm transition-colors group-hover/skill:bg-orange-500 group-hover/skill:text-white group-hover/skill:border-orange-500">
                       <TechIcon id={skill.id} className="h-6.5 w-6.5" />
                     </div>
                     <div className="min-w-0">
